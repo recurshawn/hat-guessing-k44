@@ -98,3 +98,7 @@ The same tools were run on smaller cases as a check.
 - HG(K_{3,4}).
 - A human-readable description of the 4-colour strategy.
 - A kernel-only proof of the 5-colour half.
+
+## Licence
+
+The code, data and Lean proof in this repository are released under the Apache License 2.0, the same licence as Mathlib. See [LICENSE](LICENSE). The PDF of the note on Zenodo is released under CC BY 4.0.
