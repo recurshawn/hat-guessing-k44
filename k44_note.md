@@ -1,5 +1,9 @@
 # Hat guessing on K_{4,4}: HG(K_{4,4}) = 4 (16-17 Dec 2026)
 
+Shawn Pereira
+
+Code, data and Lean proof: https://github.com/recurshawn/hat-guessing-k44
+
 **Theorem (computer-assisted).** HG(K_{4,4}) = 4. The game on K_{4,4} can be won with 4 colours (section 7) and cannot be won with 5 (sections 1-6).
 
 So the n = 4 case of the conjecture of He, Ido and Przybocki (arXiv:2010.13249) that HG(K_{n,n}) <= n for every n >= 3 holds, with equality. Before this, only n = 3 was known for small n. Ranđelović (arXiv:2611.38352) proves the conjecture for sufficiently large n. As of 17 Dec 2026, searches of arXiv, the web and GitHub found no earlier claim of either bound for K_{4,4}.
