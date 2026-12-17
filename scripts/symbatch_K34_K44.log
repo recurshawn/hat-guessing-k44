@@ -1,0 +1,8 @@
+== 3 4 rotA+trA,rotB+trB: sym_K34q4_rotAptrA_rotBptrB.cnf 94 vars 602 clauses s UNSATISFIABLE 
+== 4 4 rotA+trA,rotB+trB: sym_K44q4_rotAptrA_rotBptrB.cnf 560 vars 5880 clauses s UNSATISFIABLE 
+== 3 4 rotA+trA,rotB+trB,neg: sym_K34q4_rotAptrA_rotBptrB_neg.cnf 32 vars 160 clauses s UNSATISFIABLE 
+== 4 4 rotA+trA,rotB+trB,neg: sym_K44q4_rotAptrA_rotBptrB_neg.cnf 96 vars 768 clauses s UNSATISFIABLE 
+== 3 4 neg: sym_K34q4_neg.cnf 2128 vars 11960 clauses s UNSATISFIABLE 
+== 4 4 neg: sym_K44q4_neg.cnf 4224 vars 40256 clauses s UNSATISFIABLE 
+== 3 4 xor1: sym_K34q4_xor1.cnf 2048 vars 11776 clauses TIMEOUT 
+== 4 4 xor1: sym_K44q4_xor1.cnf 4096 vars 39936 clauses TIMEOUT 

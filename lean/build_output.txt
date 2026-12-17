@@ -1,0 +1,14 @@
+$ lake build K44   (K44Checks: ~405 s for the four native checks; K44: ~10 s)
+warning: K44.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2315 jobs).
+
+$ lake env lean Ax.lean
+'K44.hatGuessingNumber_K44_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K44Fast.allOK_true._native.native_decide.ax_1_1,
+ K44Fast.colsOK_true._native.native_decide.ax_1_1,
+ K44Fast.dpOK_true._native.native_decide.ax_1_1,
+ K44Fast.rowsOK_true._native.native_decide.ax_1_1]
+K44.hatGuessingNumber_K44_le : K44.hatGuessingNumber K44.K44G ≤ 4
+K44.no_winning_five : ¬∃ s, s.IsWinning

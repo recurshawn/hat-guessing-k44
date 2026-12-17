@@ -1,0 +1,10 @@
+K_{3,4}, 4 colours, 17 Dec 2026 (cadical, symsearch.py 3 4 4 --gens G)
+run_tr_swapA.out: s UNSATISFIABLE
+run_xor1_xor2_neg.out: s UNSATISFIABLE
+run_xor1_xor2_rotA.out: s UNSATISFIABLE
+run_xor1_xor2_rotB.out: s UNSATISFIABLE
+run_xor1_xor2_swapA.out: s UNSATISFIABLE
+run_xor1_xor2_swapA_swapB.out: s UNSATISFIABLE
+run_xor1_xor2_swapB.out: s UNSATISFIABLE
+run_xor1_xor2.out: no answer after 64 min, stopped
+run_tr.out: no answer after about 40 min, stopped
